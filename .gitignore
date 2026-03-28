@@ -16,6 +16,8 @@ build/
 out/
 !**/src/main/**/out/
 !**/src/test/**/out/
+.intellijPlatform/
+.idea/
 
 ### Eclipse ###
 .apt_generated
