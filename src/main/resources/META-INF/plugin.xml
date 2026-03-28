@@ -1,0 +1,13 @@
+<idea-plugin>
+    <id>com.plugin.Minecraft-Color-Code-Formatter</id>
+    <name>Minecraft-Color-Code-Formatter</name>
+    <vendor>Strayercat</vendor>
+    <description>Color swatches for minecraft's color codes (0xAARRGGBB and 0xRRGGBB).</description>
+
+    <depends>com.intellij.modules.platform</depends>
+    <depends>com.intellij.modules.java</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <annotator language="JAVA" implementationClass="com.plugin.minecraftcolorcodeformatter.ArgbColorAnnotator"/>
+    </extensions>
+</idea-plugin>
